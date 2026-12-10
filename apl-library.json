@@ -3,7 +3,7 @@
  "package": "qsAPI",
  "version": "1.0.0",
  "title": "مكتبة qsapi للغة APL",
- "description": "مكتبة qsAPI للغة APL. كلمات عربية للغة APL تلف حزمة qsAPI.",
+ "description": "إدارة جلسات Qlik Sense بأسماء عربية: الخدمات والمستخدمون.",
  "entry": "qsapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
